@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>FoodExpress Pro</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<header>
+  <h1>🍽 FoodNest</h1>
+
+  <input type="text" id="search" placeholder="Search food..." onkeyup="searchFood()">
+
+  <button onclick="toggleDark()">🌙</button>
+  <button onclick="openCart()">🛒 <span id="count">0</span></button>
+</header>
+
+<!-- CATEGORY MENU -->
+<section class="categories">
+  <button onclick="filterType('all')">All</button>
+  <button onclick="filterType('meal')">Meals</button>
+  <button onclick="filterType('junk')">Junk Food</button>
+  <button onclick="filterType('healthy')">Healthy</button>
+  <button onclick="filterType('drink')">Drinks</button>
+</section>
+
+<!-- SLIDER -->
+<section class="slider">
+  <img id="sliderImg">
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu"></section>
+
+<!-- CART -->
+<div id="cart" class="cart">
+  <h2>Your Cart</h2>
+  <div id="cartItems"></div>
+  <h3>Total ₹<span id="total">0</span></h3>
+  <button onclick="checkout()">Checkout</button>
+  <button onclick="closeCart()">Close</button>
+</div>
+
+<script src="script1.js"></script>
+</body>
+</html>
